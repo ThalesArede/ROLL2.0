@@ -9,7 +9,7 @@
         android:id="@+id/backgroundImage"
         android:layout_width="match_parent"
         android:layout_height="500dp"
-        android:src="@drawable/img_backGround"
+        android:src="@drawable/img_background"
         android:scaleType="center"/>
 
     <TextView

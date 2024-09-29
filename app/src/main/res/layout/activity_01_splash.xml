@@ -9,7 +9,7 @@
         android:id="@+id/backgroundImage"
         android:layout_width="match_parent"
         android:layout_height="500dp"
-        android:src="@drawable/img_backGround"
+        android:src="@drawable/img_background"
         android:scaleType="center"/>
 
     <TextView
@@ -60,7 +60,7 @@
         android:layout_alignParentBottom="true"
         android:layout_alignParentEnd="true"
         android:textColor="@color/white_50_percent"
-        android:textSize="20sp"
+        android:textSize="15sp"
         android:fontFamily="@font/roboto_light"/>
 
 </RelativeLayout>
