@@ -1,0 +1,51 @@
+<resources>
+    <string name="app_name">ROLL</string>
+
+    <!-- Content Description -->
+    <string name="return_button">Voltar</string>
+
+    <!-- Splash Screen -->
+    <string name="splash_app_version">Versão 1.0</string>
+    <string name="splash_loading">Carregando</string>
+
+    <!-- Pré-Login Screen -->
+    <string name="pre_app_name_logo_pre_login">ROLL, conecte-se</string>
+    <string name="pre_app_name_text_pre_login">Roll foi desenvolvido com o intuito de conectar ainda mais a comunidade Gearhead</string>
+    <string name="pre_login_button">Entrar</string>
+    <string name="pre_register_button">Criar conta</string>
+    <string name="pre_register_text">Criar uma conta</string>
+    <string name="pre_app_version">Versão 1.0</string>
+
+    <!-- Login Screen -->
+    <string name="login_button">Entrar</string>
+    <string name="login_text">ROLL!</string>
+    <string name="login_text_2">Bem-vindo!</string>
+    <string name="login_email_hint">E-mail</string>
+    <string name="login_password_hint">*******</string>
+    <string name="login_forgot_password">Esqueceu a senha?</string>
+    <string name="login_register_text">Não possui acesso?</string>
+    <string name="login_register">Cadastre-se</string>
+    <string name="login_app_version">Versão 1.0</string>
+
+    <!-- Register Screen -->
+    <string name="register_welcome_text">Cadastre-se</string>
+    <string name="register_name">Nome completo</string>
+    <string name="register_email">E-mail</string>
+    <string name="register_number">Telefone</string>
+    <string name="register_password">*******</string>
+    <string name="register_button">Registrar</string>
+    <string name="register_text_already">Já possui acesso?</string>
+    <string name="register_text_login">Login</string>
+    <string name="register_terms">Li e concordo com os termos de uso.</string>
+    <string name="register_version">Versão 1.0</string>
+
+    <!-- Reset Password Screen -->
+    <string name="recover_tittle">Recuperar conta</string>
+    <string name="recover_info">Escolha como deseja recuperar sua conta</string>
+    <string name="recover_button">Próximo</string>
+    <string name="recover_email">E-mail: email@hotmail.com</string>
+    <string name="recover_phone">SMS: (ddd) 9xxxx-x763</string>
+    <string name="recover_version">Versão 1.0</string>
+
+S
+</resources>

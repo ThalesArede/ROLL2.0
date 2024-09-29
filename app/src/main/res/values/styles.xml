@@ -1,0 +1,11 @@
+<resources>
+    <!-- Estilo para o gradiente de fundo -->
+    <style name="BackgroundGradient" parent="Theme.AppCompat.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/background_gradient</item>
+    </style>
+
+    <!-- Aplicando o background em telas específicas (se necessário) -->
+    <style name="AppTheme" parent="BackgroundGradient">
+        <!-- Outros itens podem ser adicionados aqui, se necessário -->
+    </style>
+</resources>

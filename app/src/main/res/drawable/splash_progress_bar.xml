@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layer-list xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Anel de fundo -->
+    <item>
+        <shape android:shape="ring" android:useLevel="false">
+            <solid android:color="#FFDA6B"/> <!-- Cor do anel de fundo -->
+            <size android:width="100dp" android:height="100dp"/>
+        </shape>
+    </item>
+    <!-- Anel de progresso -->
+    <item>
+        <rotate
+            android:fromDegrees="270"
+            android:toDegrees="270">
+            <shape android:shape="ring" android:innerRadiusRatio="2.5"
+                android:thicknessRatio="15.0" android:useLevel="true">
+                <gradient
+                    android:type="sweep"
+                    android:startColor="#4CAF50"
+                    android:endColor="#C8E6C9" />
+            </shape>
+        </rotate>
+    </item>
+</layer-list>

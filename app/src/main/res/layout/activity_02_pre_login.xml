@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@drawable/background_gradient"
+    android:padding="20dp">
+
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:src="@drawable/img_backGround"
+        android:scaleType="center"/>
+
+    <TextView
+        android:id="@+id/txtRoll"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/pre_app_name_logo_pre_login"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="100dp"
+        android:textSize="40sp"
+        android:textColor="@color/yellow"
+        android:fontFamily="@font/roboto_bold" />
+
+    <TextView
+        android:id="@+id/welcome"
+        android:layout_width="250dp"
+        android:layout_height="wrap_content"
+        android:text="@string/pre_app_name_text_pre_login"
+        android:gravity="center"
+        android:layout_below="@id/txtRoll"
+        android:layout_centerHorizontal="true"
+        android:layout_marginTop="10dp"
+        android:textSize="15sp"
+        android:textColor="@color/white_50_percent"
+        android:fontFamily="@font/roboto_light"/>
+
+    <Button
+        android:id="@+id/button_login"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="450dp"
+        android:text="@string/pre_login_button"
+        android:textColor="@color/black"
+        android:background="@drawable/button_main"
+        android:layout_below="@id/welcome"
+        android:layout_centerHorizontal="true"
+        android:textSize="20sp"
+        android:fontFamily="@font/roboto_regular"/>
+
+
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:text="@string/pre_register_button"
+        android:textColor="@color/black"
+        android:layout_below="@id/button_login"
+        android:background="@drawable/button_main"
+        android:layout_centerHorizontal="true"
+        android:textSize="20sp"
+        android:fontFamily="@font/roboto_regular"/>
+
+</RelativeLayout>

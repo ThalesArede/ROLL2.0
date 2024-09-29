@@ -1,0 +1,115 @@
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:background="@drawable/background_gradient"
+    android:padding="20dp">
+
+    <!-- ImageView for the Background Image -->
+    <ImageView
+        android:id="@+id/backgroundImage"
+        android:layout_width="match_parent"
+        android:layout_height="500dp"
+        android:src="@drawable/img_backGround"
+        android:scaleType="center"/>
+
+    <!-- Main Text View -->
+    <TextView
+        android:id="@+id/txtStart"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="120dp"
+        android:gravity="center_horizontal"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/roboto_bold"
+        android:text="@string/login_text_2"
+        android:textColor="@color/yellow"
+        android:textSize="40sp" />
+
+    <!-- Email Input Field -->
+    <RelativeLayout
+        android:id="@+id/input_email"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="380dp"
+        android:layout_below="@id/txtStart"
+        android:background="@drawable/background_input_text"
+        android:padding="5dp">
+        <EditText
+            android:id="@+id/input_email_text"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:drawableEnd="@drawable/a_ic_fill_email_24"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:inputType="textEmailAddress"
+            android:hint="@string/recover_email"
+            android:textColorHint="@color/white_50_percent"
+            tools:ignore="TextFields" />
+    </RelativeLayout>
+
+    <!-- Password Input Field -->
+    <RelativeLayout
+        android:id="@+id/input_password"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/input_email"
+        android:background="@drawable/background_input_text"
+        android:padding="5dp">
+        <EditText
+            android:id="@+id/input_password_text"
+            android:layout_width="match_parent"
+            android:layout_height="60dp"
+            android:inputType="textPassword"
+            android:drawableEnd="@drawable/a_ic_fil_lock_24"
+            android:drawablePadding="10dp"
+            android:ems="10"
+            android:textColor="@color/white_50_percent"
+            android:hint="@string/register_password"
+            android:textColorHint="@color/white_50_percent"
+            android:textSize="15sp" />
+    </RelativeLayout>
+
+    <!-- Forgot Password Link -->
+    <TextView
+        android:id="@+id/register_terms"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/input_password"
+        android:layout_alignParentEnd="true"
+        android:fontFamily="@font/roboto_bold"
+        android:text="@string/login_forgot_password"
+        android:textColor="@color/white_50_percent"
+        android:textSize="15sp" />
+
+    <!-- Login Button -->
+    <Button
+        android:id="@+id/button_register"
+        android:layout_width="match_parent"
+        android:layout_height="60dp"
+        android:layout_marginTop="20dp"
+        android:layout_below="@id/register_terms"
+        android:background="@drawable/button_main"
+        android:fontFamily="@font/roboto_regular"
+        android:gravity="center"
+        android:text="@string/login_button"
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:layout_centerHorizontal="true" />
+
+    <!-- Link to Login -->
+    <TextView
+        android:id="@+id/alreadyHave"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/button_register"
+        android:layout_centerHorizontal="true"
+        android:fontFamily="@font/roboto_bold"
+        android:text="@string/register_text_already"
+        android:textColor="@color/white_50_percent"
+        android:textSize="15sp" />
+
+</RelativeLayout>
