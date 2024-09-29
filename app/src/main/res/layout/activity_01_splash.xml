@@ -60,7 +60,7 @@
         android:layout_alignParentBottom="true"
         android:layout_alignParentEnd="true"
         android:textColor="@color/white_50_percent"
-        android:textSize="15sp"
+        android:textSize="20sp"
         android:fontFamily="@font/roboto_light"/>
 
 </RelativeLayout>
