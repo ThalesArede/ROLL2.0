@@ -1,7 +1,126 @@
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     android:background="@drawable/background_gradient"
     android:padding="30dp">
+
+    <RelativeLayout
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_alignParentEnd="true"
+        android:layout_alignParentTop="true"
+        tools:ignore="UselessParent">
+
+        <ImageButton
+            android:id="@+id/button_login_back"
+            android:layout_width="50dp"
+            android:layout_height="50dp"
+            android:contentDescription="@string/return_button"
+            android:src="@drawable/a_ic_menu_24"
+            android:background="@android:color/transparent"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:id="@+id/layoutOurs"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="80dp"
+        android:layout_alignParentStart="true"
+        android:padding="5dp"
+        tools:ignore="RelativeOverlap">
+
+        <TextView
+            android:id="@+id/txtOurs"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:gravity="center_horizontal"
+            android:layout_alignParentStart="true"
+            android:fontFamily="@font/roboto_light"
+            android:text="@string/home_our"
+            android:textColor="@color/yellow"
+            android:textSize="25sp" />
+
+        <TextView
+            android:id="@+id/txtEvents"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_below="@id/txtOurs"
+            android:gravity="center_horizontal"
+            android:layout_alignParentStart="true"
+            android:fontFamily="@font/roboto_bold"
+            android:text="@string/home_events"
+            android:textColor="@color/yellow"
+            android:textSize="30sp"
+            android:layout_marginTop="1dp"/>
+
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="55dp"
+        android:layout_height="55dp"
+        android:layout_marginTop="100dp"
+        android:layout_alignParentEnd="true"
+        android:padding="5dp">
+
+        <ImageButton
+            android:id="@+id/button_search"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:background="@drawable/button_search"
+            android:src="@drawable/a_ic_search_24"
+            android:scaleType="centerInside"
+            android:layout_centerHorizontal="true"/>
+    </RelativeLayout>
+
+    <RelativeLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:layout_marginTop="10dp"
+        android:layout_below="@id/layoutOurs"
+        android:layout_below="@id/layoutOurs"
+        android:padding="5dp">
+
+        <Button
+            android:id="@+id/button_confirmed"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:background="@drawable/button_search"
+            android:scaleType="centerInside"
+            android:layout_centerHorizontal="true"
+            android:fontFamily="@font/roboto_bold"
+            android:text="@string/home_popular"
+            android:textColor="@color/black"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/button_popular"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:background="@drawable/button_search"
+            android:scaleType="centerInside"
+            android:layout_alignParentStart="true"
+            android:fontFamily="@font/roboto_bold"
+            android:text="@string/home_top_rated"
+            android:textColor="@color/black"
+            android:textSize="12sp"/>
+
+        <Button
+            android:id="@+id/button_top_rated"
+            android:layout_width="100dp"
+            android:layout_height="40dp"
+            android:background="@drawable/button_search"
+            android:scaleType="centerInside"
+            android:layout_alignParentEnd="true"
+            android:fontFamily="@font/roboto_bold"
+            android:text="@string/home_upcoming"
+            android:textColor="@color/black"
+            android:textSize="12sp"/>
+    </RelativeLayout>
+
+
+    android:layout_below="@id/layoutOurs"
+
+
 
 </RelativeLayout>

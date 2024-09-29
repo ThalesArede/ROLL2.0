@@ -7,4 +7,5 @@
     <color name="white">#FFFFFFFF</color>
     <color name="white_50_percent">#80FFFFFF</color>
     <color name="yellow">#FFDA6B</color>
+    <color name="yellow_80">#90FFDA6B</color>
 </resources>

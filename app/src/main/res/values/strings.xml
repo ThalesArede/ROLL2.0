@@ -47,5 +47,11 @@
     <string name="recover_phone">SMS: (ddd) 9xxxx-x763</string>
     <string name="recover_version">Versão 1.0</string>
 
-S
+    <!-- Home Screen -->
+    <string name="home_our">Nossos</string>
+    <string name="home_events">Eventos</string>
+    <string name="home_popular">Popular</string>
+    <string name="home_top_rated">Confirmados</string>
+    <string name="home_upcoming">Próximos</string>
+
 </resources>
